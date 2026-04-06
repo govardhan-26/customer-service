@@ -1,0 +1,17 @@
+[project]
+name = "customer-service-swarm"
+version = "0.1.0"
+description = "Customer service system using a swarm pattern with sales, support, and billing agents that hand off to each other"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "langchain>=0.3.0",
+    "langchain-openai>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langgraph>=0.2.0",
+    "langgraph-swarm>=0.0.1",
+    "streamlit>=1.40.0",
+    "ddgs>=9.12.1",
+]
